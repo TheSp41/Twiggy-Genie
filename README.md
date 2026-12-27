@@ -1,3 +1,10 @@
+## Live Links
+- **Web App:** https://twiggy-puce.vercel.app/
+- **Backend API:** https://twiggy-genie-ucip.onrender.com
+- **MCP Endpoint:** https://twiggy-genie-ucip.onrender.com/mcp/ *(trailing slash required)*
+- **Health Check:** https://twiggy-genie-ucip.onrender.com/health
+- **Eval Token:** `POST https://twiggy-genie-ucip.onrender.com/api/eval/token`
+  
 # 🍃 Twiggy Genie
 
 **An AI-powered food-ordering backend with a remote Streamable HTTP MCP server and a streaming Next.js food concierge powered by LangGraph.**
@@ -185,7 +192,7 @@ Configure the connection:
 | Authentication | Bearer Token |
 | Header | `Authorization: Bearer <jwt-bearer-token>` |
 
-For a deployed instance, replace the localhost URL with your Render backend URL followed by `/mcp`.
+For a deployed instance, replace the localhost URL with your Render backend URL followed by `/mcp/`.
 
 Once connected, the available MCP tools can be explored and executed using the evaluation token.
 
@@ -219,8 +226,6 @@ The evaluation script measures task success, constraint violations, tool usage, 
 
 ## 📊 Evaluation Results
 
-## 📊 Evaluation Results
-
 Ran 30 sample intents end-to-end against `/api/chat/stream` using isolated `/api/eval/token` profiles (`uv run python -m scripts.run_evals --file ../data/intents.json --limit 30 --delay 1.5`).
 
 | Metric | Value |
@@ -240,7 +245,7 @@ Ran 30 sample intents end-to-end against `/api/chat/stream` using isolated `/api
 1. **Multi-step `search_restaurants` loop hitting `recursion_limit` (`#2, #5, #15, #20`):** Four intents failed with `empty_response` after executing exactly 5 `search_restaurants` calls (`~38–68s`), because `recursion_limit=12` cut off the LangGraph `agent -> tool` loop right before generating a final response. **Fix:** Increased `recursion_limit` from `12` to `20` in `backend/app/agent/genie.py`.
 2. **Groq free-tier rate limiting (`#21–#30`):** After 20+ rapid sequential requests, intents `#21–#30` returned `stream_error` almost immediately (`~1.4–2.8s`). **Fix:** Increased the inter-intent delay (`--delay 4.0`) in evaluation runs to stay within free-tier rate limits.
 
-
+## ☁️ Deployment
 ### Backend – Render
 
 Configure the backend service with:
