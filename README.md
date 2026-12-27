@@ -4,7 +4,7 @@
 
 Twiggy Genie combines intelligent restaurant discovery, personalized food recommendations, secure cart management, and conversational ordering into a unified food-ordering experience.
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for the system design, authentication model, defense-in-depth guardrails, and order confirmation flow.
+See [architecture.md](architecture.md) for the system design, authentication model, defense-in-depth guardrails, and order confirmation flow.
 
 ## ✨ Features
 
