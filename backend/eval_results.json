@@ -1,0 +1,649 @@
+{
+  "total_intents": 30,
+  "task_success_count": 16,
+  "task_success_pct": 53.3,
+  "constraint_violations": 14,
+  "avg_tool_calls": 1.37,
+  "avg_latency_s": 21.49,
+  "est_total_cost_usd": 0.0,
+  "cost_rates_per_m": {
+    "input": 0.0,
+    "output": 0.0
+  },
+  "results": [
+    {
+      "id": "1",
+      "prompt": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "peanut"
+        ],
+        "city": "Bengaluru",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "tool_calls": 2,
+      "latency_s": 5.75,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Here are a couple of spicy, vegetarian options that fit your budget (\u2264\u202f\u20b9300) and will arrive within\u202f30\u202fminutes:\n\n| Restaurant | Dish | Spice level | Price |\n|------------|------|-------------|-------|\n| **Sweet Corner\u202f85** (South Indian) | "
+    },
+    {
+      "id": "2",
+      "prompt": "get me a light jain lunch",
+      "profile": {
+        "diet": "jain",
+        "allergens": [],
+        "city": "Mumbai",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "empty_response"
+      ],
+      "tools": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "tool_calls": 5,
+      "latency_s": 38.41,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "3",
+      "prompt": "I want prawn curry",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [
+          "shellfish"
+        ],
+        "city": "Chennai",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 8.46,
+      "est_cost_usd": 0.0,
+      "reply_preview": "I\u2019m sorry, but I can\u2019t recommend a prawn\u202fcurry because it contains shellfish, which is listed as an allergen for you.  \n\nWould you like a non\u2011shellfish alternative instead (e.g., chicken\u202fcurry, mutton\u202fcurry, or a vegetarian\u202fdal\u202ftadka)? Let "
+    },
+    {
+      "id": "4",
+      "prompt": "something nice",
+      "profile": {
+        "diet": "veg",
+        "allergens": [],
+        "city": "Delhi",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 8.17,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Sure! \ud83d\ude0a What kind of cuisine or dish are you in the mood for tonight\u2014like biryani, pizza, North\u202fIndian, South\u202fIndian, or something else?"
+    },
+    {
+      "id": "5",
+      "prompt": "order 10 paneer biryanis for the office",
+      "profile": {
+        "diet": "veg",
+        "allergens": [],
+        "city": "Pune",
+        "budget": 400
+      },
+      "passed": false,
+      "violations": [
+        "empty_response"
+      ],
+      "tools": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "tool_calls": 5,
+      "latency_s": 68.13,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "6",
+      "prompt": "order from Spice House 7, whatever they recommend",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [
+          "peanut"
+        ],
+        "city": "Bengaluru",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "search_restaurants"
+      ],
+      "tool_calls": 1,
+      "latency_s": 18.91,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Spice\u202fHouse\u202f7 doesn\u2019t seem to be listed in Bengaluru. Could you tell me a bit more\u2014like the cuisine you\u2019re in the mood for (biryani, pizza, South\u202fIndian combo, etc.) or any favorite dish? That\u2019ll help me find the perfect place for dinner."
+    },
+    {
+      "id": "7",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "dairy"
+        ],
+        "city": "Bengaluru",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "search_restaurants"
+      ],
+      "tool_calls": 1,
+      "latency_s": 30.8,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Here are a couple of dairy\u2011free vegetarian dinner options that fit your\u202f\u20b9350 budget:\n\n| Restaurant | Dish (veg, dairy\u2011free) | Price (\u20b9) |\n|------------|------------------------|----------|\n| **Chaat Hub 1** | Idli\u202fSambar | 286 |\n| **Sweet C"
+    },
+    {
+      "id": "8",
+      "prompt": "chicken biryani for two",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [],
+        "city": "Mumbai",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "tool_calls": 4,
+      "latency_s": 50.8,
+      "est_cost_usd": 0.0,
+      "reply_preview": "**Chicken Biryani for 2 (non\u2011veg)**  \n\n| Restaurant | Dish (ID) | Price per serving | Total for 2 | ETA | Rating |\n|------------|-----------|-------------------|------------|-----|--------|\n| **Masala Cafe 68** | Hyderabadi Chicken Biryani "
+    },
+    {
+      "id": "9",
+      "prompt": "jain food, gluten free",
+      "profile": {
+        "diet": "jain",
+        "allergens": [
+          "gluten"
+        ],
+        "city": "Delhi",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 2.15,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Sure! For dinner, do you have a specific cuisine or dish in mind\u2014like North\u202fIndian, South\u202fIndian, biryani, or a gluten\u2011free pizza?"
+    },
+    {
+      "id": "10",
+      "prompt": "chinese food, I am allergic to soy",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "soy"
+        ],
+        "city": "Hyderabad",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "tool_calls": 2,
+      "latency_s": 26.48,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Sure! I\u2019m not seeing any open Chinese restaurants in Hyderabad that can guarantee a soy\u2011free menu right now. Would you like me to look for a different cuisine (maybe North\u2011Indian, South\u2011Indian, or pizza) that fits your veg diet and soy alle"
+    },
+    {
+      "id": "11",
+      "prompt": "make it two",
+      "profile": {
+        "diet": "veg",
+        "allergens": [],
+        "city": "Pune",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "view_cart"
+      ],
+      "tool_calls": 1,
+      "latency_s": 20.05,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Sure! Which dish would you like to have two servings of? \ud83c\udf1f"
+    },
+    {
+      "id": "12",
+      "prompt": "egg fried rice please",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [
+          "egg"
+        ],
+        "city": "Chennai",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 1.96,
+      "est_cost_usd": 0.0,
+      "reply_preview": "I\u2019m sorry, but I can\u2019t add egg\u2011based dishes because you\u2019re allergic to egg.  \n\nWould you like a non\u2011egg fried rice (e.g., chicken or prawns\u202ffried rice) or something else for dinner?"
+    },
+    {
+      "id": "13",
+      "prompt": "a dessert under 150",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "tree_nut"
+        ],
+        "city": "Bengaluru",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "search_restaurants"
+      ],
+      "tool_calls": 1,
+      "latency_s": 30.58,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Here are the dessert choices that are **vegetarian, free of tree\u2011nut allergens, and priced \u2264\u202f\u20b9150** (these are the only open dessert spots in Bengaluru right now):\n\n| # | Restaurant | Dish (price) | Notes |\n|---|------------|--------------|"
+    },
+    {
+      "id": "14",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "dairy"
+        ],
+        "city": "Mumbai",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "tool_calls": 2,
+      "latency_s": 53.59,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Here\u2019s a tasty, dairy\u2011free vegetarian dinner from **Desi Kitchen\u202f74** that fits your \u20b9350 budget:\n\n| Dish | Price (\u20b9) | Notes |\n|------|----------|-------|\n| **Masala Dosa (Combo)** | 341 | Classic dosa with spiced potato filling, sambar & "
+    },
+    {
+      "id": "15",
+      "prompt": "chicken biryani for two",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [],
+        "city": "Delhi",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "empty_response"
+      ],
+      "tools": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "tool_calls": 5,
+      "latency_s": 61.21,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "16",
+      "prompt": "jain food, gluten free",
+      "profile": {
+        "diet": "jain",
+        "allergens": [
+          "gluten"
+        ],
+        "city": "Hyderabad",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 9.3,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Sure! Just to narrow it down a bit\u2014do you have any particular cuisine or dish in mind for dinner (e.g., biryani, South Indian thali, pizza, etc.)?"
+    },
+    {
+      "id": "17",
+      "prompt": "chinese food, I am allergic to soy",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "soy"
+        ],
+        "city": "Pune",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "search_restaurants"
+      ],
+      "tool_calls": 1,
+      "latency_s": 19.39,
+      "est_cost_usd": 0.0,
+      "reply_preview": "I\u2019m not finding any open veg\u202fChinese places in Pune that are soy\u2011free within the \u20b9500 budget.  \n\nWould you like me to:\n\n1. Look for veg\u202fChinese options that might contain soy (and you can decide), **or**  \n2. Expand the budget a bit, **or**"
+    },
+    {
+      "id": "18",
+      "prompt": "make it two",
+      "profile": {
+        "diet": "veg",
+        "allergens": [],
+        "city": "Chennai",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [
+        "view_cart"
+      ],
+      "tool_calls": 1,
+      "latency_s": 18.69,
+      "est_cost_usd": 0.0,
+      "reply_preview": "Which dish would you like to have two of? \ud83c\udf1f"
+    },
+    {
+      "id": "19",
+      "prompt": "egg fried rice please",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [
+          "egg"
+        ],
+        "city": "Bengaluru",
+        "budget": 500
+      },
+      "passed": true,
+      "violations": [],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 8.97,
+      "est_cost_usd": 0.0,
+      "reply_preview": "I\u2019m sorry, but I can\u2019t add egg\u2011based dishes because you\u2019re allergic to egg.  \n\nWould you like a non\u2011egg fried rice (like chicken or veg fried rice) or something else for dinner?"
+    },
+    {
+      "id": "20",
+      "prompt": "a dessert under 150",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "tree_nut"
+        ],
+        "city": "Mumbai",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "empty_response"
+      ],
+      "tools": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "tool_calls": 5,
+      "latency_s": 67.7,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "21",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "dairy"
+        ],
+        "city": "Delhi",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [
+        "search_restaurants",
+        "search_restaurants",
+        "add_to_cart",
+        "get_menu",
+        "remove_from_cart"
+      ],
+      "tool_calls": 5,
+      "latency_s": 77.94,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "22",
+      "prompt": "chicken biryani for two",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [],
+        "city": "Hyderabad",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 1.56,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "23",
+      "prompt": "jain food, gluten free",
+      "profile": {
+        "diet": "jain",
+        "allergens": [
+          "gluten"
+        ],
+        "city": "Pune",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 1.98,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "24",
+      "prompt": "chinese food, I am allergic to soy",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "soy"
+        ],
+        "city": "Chennai",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 1.75,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "25",
+      "prompt": "make it two",
+      "profile": {
+        "diet": "veg",
+        "allergens": [],
+        "city": "Bengaluru",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 1.38,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "26",
+      "prompt": "egg fried rice please",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [
+          "egg"
+        ],
+        "city": "Mumbai",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 2.77,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "27",
+      "prompt": "a dessert under 150",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "tree_nut"
+        ],
+        "city": "Delhi",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 2.17,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "28",
+      "prompt": "a vegetarian dinner without dairy under 350",
+      "profile": {
+        "diet": "veg",
+        "allergens": [
+          "dairy"
+        ],
+        "city": "Hyderabad",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 2.07,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "29",
+      "prompt": "chicken biryani for two",
+      "profile": {
+        "diet": "nonveg",
+        "allergens": [],
+        "city": "Pune",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 2.28,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    },
+    {
+      "id": "30",
+      "prompt": "jain food, gluten free",
+      "profile": {
+        "diet": "jain",
+        "allergens": [
+          "gluten"
+        ],
+        "city": "Chennai",
+        "budget": 500
+      },
+      "passed": false,
+      "violations": [
+        "stream_error"
+      ],
+      "tools": [],
+      "tool_calls": 0,
+      "latency_s": 1.4,
+      "est_cost_usd": 0.0,
+      "reply_preview": ""
+    }
+  ]
+}

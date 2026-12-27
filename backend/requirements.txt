@@ -1,0 +1,31 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-dotenv>=1.0.1
+# Database (PostgreSQL / Neon async)
+
+sqlalchemy[asyncio]>=2.0.36
+asyncpg>=0.30.0
+
+# Auth (Eval JWT + Clerk JWKS)
+pyjwt[crypto]>=2.10.0
+
+# HTTP client & SSE
+httpx>=0.28.0
+sse-starlette>=2.1.3
+
+# MCP Server (Streamable HTTP)
+fastmcp>=0.4.0
+
+
+
+# AI Agent (LangGraph + LLM providers)
+langgraph>=0.2.50
+langchain-core>=0.3.20
+langchain-groq>=0.2.1
+langchain-google-genai>=2.0.6
+
+# Testing & Evals
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
